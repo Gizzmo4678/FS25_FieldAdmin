@@ -79,7 +79,15 @@ Der Mod bietet zahlreiche Möglichkeiten zur Bodenbearbeitung, Aussaat, Ernte, F
 - Akustische Rückmeldungen, die abgeschaltet werden können.
 - Zusätzliche Informationsfenster.
 
-## Neu in Version 1.7.0.0
+Changelog – FS25_FieldAdmin
+Version 1.7.3.0
+Deutsch
+
+Zaunbau verbessert: Zaunelemente werden jetzt passend zur Paneellänge berechnet und lückenlos aneinandergesetzt.
+Flächenauswahl verbessert: Wurde eine Fläche mit mindestens drei Eckpunkten eingezeichnet, öffnet sich das Menü automatisch mit „Fläche einzeichnen“.
+Sicherere Bearbeitung: Bei einer aktiven eingezeichneten Fläche werden sämtliche Arbeiten ausschließlich innerhalb dieser Markierung ausgeführt.
+
+Version 1.7.0.0
 
 - Bäume können jetzt direkt über eine Rahmenauswahl in der Vogelperspektive entfernt werden.
 - Betroffene Bäume werden bereits während der Auswahl markiert.
@@ -210,8 +218,13 @@ The mod provides numerous options for soil cultivation, sowing, harvesting, fiel
 - Optional sound feedback.
 - Additional information windows.
 
-## New in version 1.7.0.0
+Changelog – FS25_FieldAdmin
+Version 1.7.3.0
+Improved fencing: Fence sections are now calculated according to panel length and placed seamlessly next to each other.
+Improved area selection: When an area with at least three corner points has been drawn, the menu automatically opens with "Draw Area" selected.
+Safer editing: When a drawn area is active, all operations are restricted to the marked area.
 
+version 1.7.0.0
 - Trees can now be removed using frame selection in bird's-eye view.
 - Affected trees are highlighted while selecting.
 - Press Enter to remove the selected trees.
@@ -341,7 +354,10 @@ Le mod offre de nombreuses possibilités pour le travail du sol, les semis, les 
 - Sons de confirmation désactivables.
 - Fenêtres d'information supplémentaires.
 
-## Nouveautés de la version 1.7.0.0
+Amélioration des clôtures : Les sections de clôture sont désormais calculées en fonction de la longueur des panneaux et placées sans aucun espace.
+Amélioration de la sélection des zones : Lorsqu'une zone comportant au moins trois points est dessinée, le menu s'ouvre automatiquement sur « Tracer une zone ».
+Modification plus sûre : Lorsqu'une zone dessinée est active, toutes les opérations sont limitées exclusivement à cette zone.
+version 1.7.0.0
 
 - Les arbres peuvent désormais être supprimés par sélection rectangulaire en vue aérienne.
 - Les arbres concernés sont immédiatement mis en évidence pendant la sélection.
